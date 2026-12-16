@@ -14,8 +14,9 @@ across the floor and a trail of paw prints leading straight to the dog.
 The caption delivers the denial: "I HAVE NEVER SEEN THAT CUSHION."
 
 The picture was generated from that brief, then converted to a
-1024x1024 palette PNG (256 colours, Floyd-Steinberg dithering, about
-0.5 MiB) to sit comfortably inside the 1 MiB gate. `main.py` copies the
+1024x1024 palette PNG (256 colours, Floyd-Steinberg dithering,
+515,602 bytes) to sit comfortably inside the 1 MiB gate. `main.py`
+checks the PNG signature, dimensions and size, then copies the
 committed `entry.png` to the output directory.
 
 ## Run
